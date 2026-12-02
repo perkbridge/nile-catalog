@@ -106,8 +106,15 @@
       "description": "Python 3.12 runtime for Nile strategies, run as a separate container next to a trading terminal.",
       "runtime_type": "python",
       "path": "nile-python-runtime",
-      "latest": "3.12-main-e8d17953",
+      "latest": "3.12-main-ef8d321e",
       "versions": [
+        {
+          "version": "3.12-main-ef8d321e",
+          "published_at": "2026-12-02T18:45:00Z",
+          "digest": "sha256:cab852353edcf2781def60dfe5b2cd1de72ae9f6c61ce054170e0f7fe5a2e19c",
+          "transfer_bytes": 50628974,
+          "notes": "Python 3.12 strategy runtime, built from nile main ef8d321e with perkbridge-connect 1.11.0: optional stop and target on pb.signal for strategies made from a Chart indicator (ADR-072, nile #1311, #1318), and Indicator.load_dir for folder indicators (1.10.0). Supersedes 3.12-main-e8d17953."
+        },
         {
           "version": "3.12-main-e8d17953",
           "published_at": "2026-12-01T20:50:00Z",
