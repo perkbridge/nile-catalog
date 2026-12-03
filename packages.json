@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "registry": "ghcr.io/perkbridge",
-  "updated_at": "2026-11-24T19:32:00Z",
+  "updated_at": "2026-12-03T16:13:22Z",
   "packages": [
     {
       "package": "nile-mt5-runtime",
@@ -9,8 +9,15 @@
       "description": "MetaTrader 5 terminal runtime with the Nile bridge.",
       "runtime_type": "metatrader5",
       "path": "nile-mt5-runtime",
-      "latest": "main-35317cd7",
+      "latest": "main-ad771b7",
       "versions": [
+        {
+          "version": "main-ad771b7",
+          "published_at": "2026-12-03T16:13:22Z",
+          "digest": "sha256:db8dcd09cbc91d8e577e668e9a36554c1c3fa7e3672c2935f3839e4d2caccd45",
+          "transfer_bytes": 932048744,
+          "notes": "Risk mode: day, week and month order limits count only opening orders (nile #1367); ca-certificates pin bump (nile #1368); Ubuntu security updates. BTCUSD qualification not run on this image yet. Go 1.27.4; Wine 11.20. Supersedes main-35317cd7."
+        },
         {
           "version": "main-35317cd7",
           "published_at": "2026-11-24T19:32:00Z",
@@ -61,8 +68,15 @@
       "description": "MetaTrader 5 terminal runtime with the Nile bridge and the DirectConnect File channel, for deployments that use DirectConnect.",
       "runtime_type": "metatrader5",
       "path": "nile-mt5-runtime-direct",
-      "latest": "main-b66c4e7",
+      "latest": "main-ad771b7",
       "versions": [
+        {
+          "version": "main-ad771b7",
+          "published_at": "2026-12-03T16:13:22Z",
+          "digest": "sha256:b37ed8156d424ed36fe564a555b95714955217e56412298e429b60b957fbf08a",
+          "transfer_bytes": 942351422,
+          "notes": "DirectConnect File channel, same changes as nile-mt5-runtime main-ad771b7 (nile #1367, #1368, Ubuntu security updates). BTCUSD qualification not run on this image yet. Go 1.27.4; Wine 11.20. Supersedes main-b66c4e7."
+        },
         {
           "version": "main-b66c4e7",
           "published_at": "2026-11-16T21:30:00Z",
