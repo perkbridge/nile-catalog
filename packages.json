@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "registry": "ghcr.io/perkbridge",
-  "updated_at": "2026-12-03T16:13:22Z",
+  "updated_at": "2026-12-08T21:41:38Z",
   "packages": [
     {
       "package": "nile-mt5-runtime",
@@ -179,6 +179,24 @@
             "gateway_uid": 20001,
             "gateway_gid": 20001
           }
+        }
+      ]
+    },
+    {
+      "package": "nile-timemachine-runtime",
+      "name": "Time Machine",
+      "description": "Time Machine back-test engine (ADR-051): historical market simulation for strategy back-tests.",
+      "runtime_type": "backtest",
+      "engine": "timemachine",
+      "path": "nile-timemachine-runtime",
+      "latest": "1.4.1-alpha.17",
+      "versions": [
+        {
+          "version": "1.4.1-alpha.17",
+          "published_at": "2026-12-08T21:47:00Z",
+          "digest": "sha256:4b5c3dd00f661d0ee871200d36446e751833cd98e62855c679e2dfc14b92d75a",
+          "transfer_bytes": 5946732,
+          "notes": "First catalog release of the Time Machine back-test engine, built from nile main a623d878 (same as Nile 1.4.1-alpha.17). Needs licence feature backtest and a server tagged backtest=allowed. Trivy: 0 Critical/High."
         }
       ]
     }
