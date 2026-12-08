@@ -19,6 +19,11 @@
           "name": { "type": "string", "minLength": 1, "maxLength": 80 },
           "description": { "type": "string", "maxLength": 300 },
           "runtime_type": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "engine": {
+            "description": "Back-test engine packages only (runtime_type backtest, ADR-051 Amendment 1 D2): the engine id, one the Control Plane compiles in (timemachine). Absent for every other runtime type.",
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]{0,31}$"
+          },
           "path": { "type": "string", "pattern": "^[a-z0-9._-]+(/[a-z0-9._-]+)*$" },
           "latest": { "type": "string" },
           "versions": {
