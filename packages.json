@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "registry": "ghcr.io/perkbridge",
-  "updated_at": "2026-12-08T21:41:38Z",
+  "updated_at": "2026-12-08T21:46:57Z",
   "packages": [
     {
       "package": "nile-mt5-runtime",
@@ -9,8 +9,15 @@
       "description": "MetaTrader 5 terminal runtime with the Nile bridge.",
       "runtime_type": "metatrader5",
       "path": "nile-mt5-runtime",
-      "latest": "main-ad771b7",
+      "latest": "main-a623d87",
       "versions": [
+        {
+          "version": "main-a623d87",
+          "published_at": "2026-12-08T21:42:00Z",
+          "digest": "sha256:4465d427db44ed6ebc1b4d36e73de58bd7d3eaef632af7893a87a7ccdcbe76e9",
+          "transfer_bytes": 932532851,
+          "notes": "NileTrade 1.10.0 (deal_orders history, nile #1561); EA terminal mode and EA measures (#1583); opening-order rule ADR-034 A7; Ubuntu security updates. TestGlobalsRoundTrip test-only failure accepted by PO. BTCUSD qualification not run. Supersedes main-ad771b7."
+        },
         {
           "version": "main-ad771b7",
           "published_at": "2026-12-03T16:13:22Z",
@@ -68,8 +75,15 @@
       "description": "MetaTrader 5 terminal runtime with the Nile bridge and the DirectConnect File channel, for deployments that use DirectConnect.",
       "runtime_type": "metatrader5",
       "path": "nile-mt5-runtime-direct",
-      "latest": "main-ad771b7",
+      "latest": "main-a623d87",
       "versions": [
+        {
+          "version": "main-a623d87",
+          "published_at": "2026-12-08T21:42:00Z",
+          "digest": "sha256:4588c7d98d9dce669da5429b320309285ba4e65860f1e6676997985235125d46",
+          "transfer_bytes": 942969361,
+          "notes": "DirectConnect File channel, same changes as nile-mt5-runtime main-a623d87 (NileTrade 1.10.0, EA, ADR-034 A7, Ubuntu security updates). BTCUSD qualification not run. Supersedes main-ad771b7."
+        },
         {
           "version": "main-ad771b7",
           "published_at": "2026-12-03T16:13:22Z",
