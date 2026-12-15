@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "registry": "ghcr.io/perkbridge",
-  "updated_at": "2026-12-08T21:46:57Z",
+  "updated_at": "2026-12-15T10:49:36Z",
   "packages": [
     {
       "package": "nile-mt5-runtime",
@@ -203,8 +203,15 @@
       "runtime_type": "backtest",
       "engine": "timemachine",
       "path": "nile-timemachine-runtime",
-      "latest": "1.4.1-alpha.17",
+      "latest": "1.4.1-alpha.24",
       "versions": [
+        {
+          "version": "1.4.1-alpha.24",
+          "published_at": "2026-12-15T10:49:36Z",
+          "digest": "sha256:3b2800c7fdfaa9d0398ead70e2f7d8744193c25d02038f4882fc907e851ca7b7",
+          "transfer_bytes": 5947678,
+          "notes": "From nile main f14ce73e (Nile 1.4.1-alpha.24). New: default venue profile for import (#1668), tick values for ctx.trade sizing (#1686), no slippage model means none (#1694), profile rule checks (#1695). Needs licence feature backtest, server tag backtest=allowed. Trivy: 0 Critical/High."
+        },
         {
           "version": "1.4.1-alpha.17",
           "published_at": "2026-12-08T21:47:00Z",
