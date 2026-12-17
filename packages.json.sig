@@ -2,5 +2,5 @@
   "schema": "nile.catalog.signature/v1",
   "key_id": "nile-catalog-1",
   "algorithm": "ed25519",
-  "signature": "GZzo90Wvp77DWANqP6bUaGdxzebULLw2WS1zhVV49NGGSsz2Nf7frjV50cd8KnCGhCCcweILZQxRf591NKLcAA=="
+  "signature": "CKpg4b7JWUgi3CcLDo1SqPKYQANMizENlWJ1ctEw6BQ1X2khspC+J5g3qWQtD77UQ5C0lq1R5CZ2nAeydUQHDA=="
 }
