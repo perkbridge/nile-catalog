@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "registry": "ghcr.io/perkbridge",
-  "updated_at": "2026-12-18T09:50:00Z",
+  "updated_at": "2026-12-18T10:15:00Z",
   "packages": [
     {
       "package": "nile-mt5-runtime",
@@ -9,8 +9,15 @@
       "description": "MetaTrader 5 terminal runtime with the Nile bridge.",
       "runtime_type": "metatrader5",
       "path": "nile-mt5-runtime",
-      "latest": "main-a623d87",
+      "latest": "main-e7c47d7",
       "versions": [
+        {
+          "version": "main-e7c47d7",
+          "published_at": "2026-12-18T10:15:00Z",
+          "digest": "sha256:ae0900b3c4596bb217adf3b7ffabbaf0ab056bdb540e82c61a54eb25066830b1",
+          "transfer_bytes": 934025693,
+          "notes": "Fixes risk-mode submit/close/calendar refused on cb46ed3 and 2875cbd (#1855, #1856); market holidays (ADR-081); Go 1.27.5. Trivy 0 Critical, 2 High. BTCUSD qualification NOT run; risk-mode order and close path not yet verified on a real terminal."
+        },
         {
           "version": "main-2875cbd",
           "published_at": "2026-12-18T09:40:00Z",
@@ -89,8 +96,15 @@
       "description": "MetaTrader 5 terminal runtime with the Nile bridge and the DirectConnect File channel, for deployments that use DirectConnect.",
       "runtime_type": "metatrader5",
       "path": "nile-mt5-runtime-direct",
-      "latest": "main-a623d87",
+      "latest": "main-e7c47d7",
       "versions": [
+        {
+          "version": "main-e7c47d7",
+          "published_at": "2026-12-18T10:15:00Z",
+          "digest": "sha256:c572a5f3412b75ed9e447524bccdf42ec70ad857e72842f1411ad7090049d870",
+          "transfer_bytes": 944638128,
+          "notes": "DirectConnect File channel; same as nile-mt5-runtime main-e7c47d7 (risk-mode fixes #1855, #1856; ADR-081; Go 1.27.5). Trivy 0 Critical, 2 High. BTCUSD qualification NOT run; risk-mode order and close path not yet verified on a real terminal."
+        },
         {
           "version": "main-2875cbd",
           "published_at": "2026-12-18T09:40:00Z",
