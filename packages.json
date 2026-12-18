@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "registry": "ghcr.io/perkbridge",
-  "updated_at": "2026-12-18T10:15:00Z",
+  "updated_at": "2026-12-18T13:30:00Z",
   "packages": [
     {
       "package": "nile-mt5-runtime",
@@ -9,14 +9,21 @@
       "description": "MetaTrader 5 terminal runtime with the Nile bridge.",
       "runtime_type": "metatrader5",
       "path": "nile-mt5-runtime",
-      "latest": "main-e7c47d7",
+      "latest": "main-8688d66",
       "versions": [
+        {
+          "version": "main-8688d66",
+          "published_at": "2026-12-18T13:30:00Z",
+          "digest": "sha256:008eb03359de4bf5ae604845cd86a0987cc8b564f7acd311779ca291a47d1489",
+          "transfer_bytes": 934027075,
+          "notes": "Fixes #1862 (calendar values with unreadable events), #1855, #1856. Trivy 0 Critical, 2 High. BTCUSD qualification NOT run. NileTrade MQL5 change compiles at session start, not yet run on a real terminal: test on one account first."
+        },
         {
           "version": "main-e7c47d7",
           "published_at": "2026-12-18T10:15:00Z",
           "digest": "sha256:ae0900b3c4596bb217adf3b7ffabbaf0ab056bdb540e82c61a54eb25066830b1",
           "transfer_bytes": 934025693,
-          "notes": "Fixes risk-mode submit/close/calendar refused on cb46ed3 and 2875cbd (#1855, #1856); market holidays (ADR-081); Go 1.27.5. Trivy 0 Critical, 2 High. BTCUSD qualification NOT run; risk-mode order and close path not yet verified on a real terminal."
+          "notes": "Calendar news rule can fail with MQL5 error 5402 (fixed in main-8688d66). Fixes risk-mode submit/close/calendar refused on cb46ed3 and 2875cbd (#1855, #1856); market holidays (ADR-081); Go 1.27.5. Trivy 0 Critical, 2 High. BTCUSD qualification NOT run; risk-mode order and close path not yet verif..."
         },
         {
           "version": "main-2875cbd",
@@ -96,14 +103,21 @@
       "description": "MetaTrader 5 terminal runtime with the Nile bridge and the DirectConnect File channel, for deployments that use DirectConnect.",
       "runtime_type": "metatrader5",
       "path": "nile-mt5-runtime-direct",
-      "latest": "main-e7c47d7",
+      "latest": "main-8688d66",
       "versions": [
+        {
+          "version": "main-8688d66",
+          "published_at": "2026-12-18T13:30:00Z",
+          "digest": "sha256:75d2c112216d7ebb3e6558f046ecbd6a562f3092fbb1478693aea5471cfb1151",
+          "transfer_bytes": 944641448,
+          "notes": "DirectConnect File channel; same as nile-mt5-runtime main-8688d66 (#1862, #1855, #1856). BTCUSD qualification NOT run. NileTrade MQL5 change compiles at session start, not yet run on a real terminal: test on one account first."
+        },
         {
           "version": "main-e7c47d7",
           "published_at": "2026-12-18T10:15:00Z",
           "digest": "sha256:c572a5f3412b75ed9e447524bccdf42ec70ad857e72842f1411ad7090049d870",
           "transfer_bytes": 944638128,
-          "notes": "DirectConnect File channel; same as nile-mt5-runtime main-e7c47d7 (risk-mode fixes #1855, #1856; ADR-081; Go 1.27.5). Trivy 0 Critical, 2 High. BTCUSD qualification NOT run; risk-mode order and close path not yet verified on a real terminal."
+          "notes": "Calendar news rule can fail with MQL5 error 5402 (fixed in main-8688d66). DirectConnect File channel; same as nile-mt5-runtime main-e7c47d7 (risk-mode fixes #1855, #1856; ADR-081; Go 1.27.5). Trivy 0 Critical, 2 High. BTCUSD qualification NOT run; risk-mode order and close path not yet verified o..."
         },
         {
           "version": "main-2875cbd",
