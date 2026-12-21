@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "registry": "ghcr.io/perkbridge",
-  "updated_at": "2026-12-18T13:30:00Z",
+  "updated_at": "2026-12-21T21:55:00Z",
   "packages": [
     {
       "package": "nile-mt5-runtime",
@@ -266,8 +266,18 @@
       "runtime_type": "backtest",
       "engine": "timemachine",
       "path": "nile-timemachine-runtime",
-      "latest": "1.4.1-alpha.26",
+      "latest": "1.4.1-alpha.29",
       "versions": [
+        {
+          "version": "1.4.1-alpha.29",
+          "published_at": "2026-12-21T21:55:00Z",
+          "digest": "sha256:6bcc6a539c79ae8b73db026aabdef803ababf8c93f440188dcf5fca1a0097874",
+          "transfer_bytes": 6043389,
+          "notes": "From nile main eb166337 (Nile 1.4.1-alpha.29). New: ADR-051 Am.6 data gaps (#1860 #1865 #1874 #1882), market-holiday risk fields (#1887), Go 1.27.5. Trivy 0 Critical, 0 High. Existing back-tests need their engine updated from the Deployments page.",
+          "engine_features": [
+            "profile_documents_v1"
+          ]
+        },
         {
           "version": "1.4.1-alpha.26",
           "published_at": "2026-12-17T11:00:00Z",
