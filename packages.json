@@ -266,8 +266,18 @@
       "runtime_type": "backtest",
       "engine": "timemachine",
       "path": "nile-timemachine-runtime",
-      "latest": "1.4.1-alpha.32",
+      "latest": "1.4.1-alpha.33",
       "versions": [
+        {
+          "version": "1.4.1-alpha.33",
+          "published_at": "2026-12-22T16:10:00Z",
+          "digest": "sha256:7b57115901cbbc2cb3c3a11d690dff74654360ce0113b5146a6c7c62007a9070",
+          "transfer_bytes": 6045674,
+          "notes": "From nile main d73e830f (Nile 1.4.1-alpha.33). New: back-tests fail fast on bars finer than the dataset; faster run progress (#2030). Trivy 0 Critical, 0 High. Update existing back-tests from the Deployments page.",
+          "engine_features": [
+            "profile_documents_v1"
+          ]
+        },
         {
           "version": "1.4.1-alpha.32",
           "published_at": "2026-12-22T14:05:00Z",
