@@ -59,7 +59,8 @@ control-plane release catalog-verify --file limitations.json
 
 Exchange holidays and early closes, written by hand from the exchanges' public announcements. Every Control Plane that
 knows the file downloads it every hour. Each calendar names its sources; times are in the calendar's own zone. Only
-dates confirmed by the exchange itself are listed.
+dates taken from the exchange's own publication are listed. CME may still change its holiday hours until about two weeks
+before each holiday, so the `xcme-*` rows are checked again then.
 
 `serial` is the UTC date of `updated_at` followed by 01 to 99, and must rise with every change. A future date that is
 left out of a later file stays in use; to take one back, list it under the calendar's `withdrawn` with a reason, and

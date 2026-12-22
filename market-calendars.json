@@ -1,7 +1,7 @@
 {
  "schema": "nile.market-calendars/v1",
- "serial": 2026122202,
- "updated_at": "2026-12-22T09:41:44Z",
+ "serial": 2026122203,
+ "updated_at": "2026-12-22T09:57:38Z",
  "calendars": [
   {
    "id": "xasx",
@@ -80,6 +80,408 @@
      "kind": "early_close",
      "from": "14:10",
      "name": "New Year's Eve"
+    }
+   ]
+  },
+  {
+   "id": "xcme-energy",
+   "name": "CME energy (NYMEX)",
+   "zone": "America/Chicago",
+   "covers_to": "2027-12-31",
+   "sources": [
+    "https://www.cmegroup.com/trading-hours",
+    "https://crosstrade.io/blog/cme-trading-hours-2027",
+    "https://www.marketframework.com/tools/futures-holiday-hours"
+   ],
+   "events": [
+    {
+     "date": "2026-12-24",
+     "kind": "early_close",
+     "from": "12:45",
+     "name": "Christmas Eve"
+    },
+    {
+     "date": "2026-12-25",
+     "kind": "closed",
+     "name": "Christmas Day"
+    },
+    {
+     "date": "2026-12-31",
+     "kind": "early_close",
+     "from": "16:00",
+     "name": "New Year's Eve (no evening session)"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "closed",
+     "name": "New Year's Day"
+    },
+    {
+     "date": "2027-01-18",
+     "kind": "halt",
+     "from": "13:30",
+     "to": "17:00",
+     "name": "Martin Luther King Jr. Day"
+    },
+    {
+     "date": "2027-02-15",
+     "kind": "halt",
+     "from": "13:30",
+     "to": "17:00",
+     "name": "Presidents' Day"
+    },
+    {
+     "date": "2027-03-25",
+     "kind": "early_close",
+     "from": "16:00",
+     "name": "Eve of Good Friday (no evening session)"
+    },
+    {
+     "date": "2027-03-26",
+     "kind": "closed",
+     "name": "Good Friday"
+    },
+    {
+     "date": "2027-05-31",
+     "kind": "halt",
+     "from": "13:30",
+     "to": "17:00",
+     "name": "Memorial Day"
+    },
+    {
+     "date": "2027-06-18",
+     "kind": "early_close",
+     "from": "12:00",
+     "name": "Juneteenth (observed)"
+    },
+    {
+     "date": "2027-07-05",
+     "kind": "halt",
+     "from": "13:30",
+     "to": "17:00",
+     "name": "Independence Day (observed)"
+    },
+    {
+     "date": "2027-09-06",
+     "kind": "halt",
+     "from": "13:30",
+     "to": "17:00",
+     "name": "Labor Day"
+    },
+    {
+     "date": "2027-11-25",
+     "kind": "halt",
+     "from": "13:30",
+     "to": "17:00",
+     "name": "Thanksgiving Day"
+    },
+    {
+     "date": "2027-11-26",
+     "kind": "early_close",
+     "from": "13:45",
+     "name": "Day after Thanksgiving"
+    },
+    {
+     "date": "2027-12-23",
+     "kind": "early_close",
+     "from": "16:00",
+     "name": "Eve of Christmas closure (no evening session)"
+    },
+    {
+     "date": "2027-12-24",
+     "kind": "closed",
+     "name": "Christmas Day (observed)"
+    }
+   ]
+  },
+  {
+   "id": "xcme-equity",
+   "name": "CME equity index futures",
+   "zone": "America/Chicago",
+   "covers_to": "2027-12-31",
+   "sources": [
+    "https://www.cmegroup.com/trading-hours",
+    "https://crosstrade.io/blog/cme-trading-hours-2027",
+    "https://www.marketframework.com/tools/futures-holiday-hours"
+   ],
+   "events": [
+    {
+     "date": "2026-12-24",
+     "kind": "early_close",
+     "from": "12:15",
+     "name": "Christmas Eve"
+    },
+    {
+     "date": "2026-12-25",
+     "kind": "closed",
+     "name": "Christmas Day"
+    },
+    {
+     "date": "2026-12-31",
+     "kind": "early_close",
+     "from": "16:00",
+     "name": "New Year's Eve (no evening session)"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "closed",
+     "name": "New Year's Day"
+    },
+    {
+     "date": "2027-01-18",
+     "kind": "halt",
+     "from": "12:00",
+     "to": "17:00",
+     "name": "Martin Luther King Jr. Day"
+    },
+    {
+     "date": "2027-02-15",
+     "kind": "halt",
+     "from": "12:00",
+     "to": "17:00",
+     "name": "Presidents' Day"
+    },
+    {
+     "date": "2027-03-25",
+     "kind": "early_close",
+     "from": "16:00",
+     "name": "Eve of Good Friday (no evening session)"
+    },
+    {
+     "date": "2027-03-26",
+     "kind": "closed",
+     "name": "Good Friday"
+    },
+    {
+     "date": "2027-05-31",
+     "kind": "halt",
+     "from": "12:00",
+     "to": "17:00",
+     "name": "Memorial Day"
+    },
+    {
+     "date": "2027-06-18",
+     "kind": "early_close",
+     "from": "12:00",
+     "name": "Juneteenth (observed)"
+    },
+    {
+     "date": "2027-07-05",
+     "kind": "halt",
+     "from": "12:00",
+     "to": "17:00",
+     "name": "Independence Day (observed)"
+    },
+    {
+     "date": "2027-09-06",
+     "kind": "halt",
+     "from": "12:00",
+     "to": "17:00",
+     "name": "Labor Day"
+    },
+    {
+     "date": "2027-11-25",
+     "kind": "halt",
+     "from": "12:00",
+     "to": "17:00",
+     "name": "Thanksgiving Day"
+    },
+    {
+     "date": "2027-11-26",
+     "kind": "early_close",
+     "from": "12:15",
+     "name": "Day after Thanksgiving"
+    },
+    {
+     "date": "2027-12-23",
+     "kind": "early_close",
+     "from": "16:00",
+     "name": "Eve of Christmas closure (no evening session)"
+    },
+    {
+     "date": "2027-12-24",
+     "kind": "closed",
+     "name": "Christmas Day (observed)"
+    }
+   ]
+  },
+  {
+   "id": "xcme-fx",
+   "name": "CME FX futures",
+   "zone": "America/Chicago",
+   "covers_to": "2027-12-31",
+   "sources": [
+    "https://www.cmegroup.com/trading-hours",
+    "https://crosstrade.io/blog/cme-trading-hours-2027",
+    "https://www.marketframework.com/tools/futures-holiday-hours"
+   ],
+   "events": [
+    {
+     "date": "2026-12-24",
+     "kind": "early_close",
+     "from": "12:45",
+     "name": "Christmas Eve"
+    },
+    {
+     "date": "2026-12-25",
+     "kind": "closed",
+     "name": "Christmas Day"
+    },
+    {
+     "date": "2026-12-31",
+     "kind": "early_close",
+     "from": "16:00",
+     "name": "New Year's Eve (no evening session)"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "closed",
+     "name": "New Year's Day"
+    },
+    {
+     "date": "2027-03-25",
+     "kind": "early_close",
+     "from": "16:00",
+     "name": "Eve of Good Friday (no evening session)"
+    },
+    {
+     "date": "2027-03-26",
+     "kind": "closed",
+     "name": "Good Friday"
+    },
+    {
+     "date": "2027-06-18",
+     "kind": "early_close",
+     "from": "12:00",
+     "name": "Juneteenth (observed)"
+    },
+    {
+     "date": "2027-11-26",
+     "kind": "early_close",
+     "from": "13:45",
+     "name": "Day after Thanksgiving"
+    },
+    {
+     "date": "2027-12-23",
+     "kind": "early_close",
+     "from": "16:00",
+     "name": "Eve of Christmas closure (no evening session)"
+    },
+    {
+     "date": "2027-12-24",
+     "kind": "closed",
+     "name": "Christmas Day (observed)"
+    }
+   ]
+  },
+  {
+   "id": "xcme-metals",
+   "name": "CME metals (COMEX)",
+   "zone": "America/Chicago",
+   "covers_to": "2027-12-31",
+   "sources": [
+    "https://www.cmegroup.com/trading-hours",
+    "https://crosstrade.io/blog/cme-trading-hours-2027",
+    "https://www.marketframework.com/tools/futures-holiday-hours"
+   ],
+   "events": [
+    {
+     "date": "2026-12-24",
+     "kind": "early_close",
+     "from": "12:45",
+     "name": "Christmas Eve"
+    },
+    {
+     "date": "2026-12-25",
+     "kind": "closed",
+     "name": "Christmas Day"
+    },
+    {
+     "date": "2026-12-31",
+     "kind": "early_close",
+     "from": "16:00",
+     "name": "New Year's Eve (no evening session)"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "closed",
+     "name": "New Year's Day"
+    },
+    {
+     "date": "2027-01-18",
+     "kind": "halt",
+     "from": "13:30",
+     "to": "17:00",
+     "name": "Martin Luther King Jr. Day"
+    },
+    {
+     "date": "2027-02-15",
+     "kind": "halt",
+     "from": "13:30",
+     "to": "17:00",
+     "name": "Presidents' Day"
+    },
+    {
+     "date": "2027-03-25",
+     "kind": "early_close",
+     "from": "16:00",
+     "name": "Eve of Good Friday (no evening session)"
+    },
+    {
+     "date": "2027-03-26",
+     "kind": "closed",
+     "name": "Good Friday"
+    },
+    {
+     "date": "2027-05-31",
+     "kind": "halt",
+     "from": "13:30",
+     "to": "17:00",
+     "name": "Memorial Day"
+    },
+    {
+     "date": "2027-06-18",
+     "kind": "early_close",
+     "from": "12:00",
+     "name": "Juneteenth (observed)"
+    },
+    {
+     "date": "2027-07-05",
+     "kind": "halt",
+     "from": "13:30",
+     "to": "17:00",
+     "name": "Independence Day (observed)"
+    },
+    {
+     "date": "2027-09-06",
+     "kind": "halt",
+     "from": "13:30",
+     "to": "17:00",
+     "name": "Labor Day"
+    },
+    {
+     "date": "2027-11-25",
+     "kind": "halt",
+     "from": "13:30",
+     "to": "17:00",
+     "name": "Thanksgiving Day"
+    },
+    {
+     "date": "2027-11-26",
+     "kind": "early_close",
+     "from": "13:45",
+     "name": "Day after Thanksgiving"
+    },
+    {
+     "date": "2027-12-23",
+     "kind": "early_close",
+     "from": "16:00",
+     "name": "Eve of Christmas closure (no evening session)"
+    },
+    {
+     "date": "2027-12-24",
+     "kind": "closed",
+     "name": "Christmas Day (observed)"
     }
    ]
   },
