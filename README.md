@@ -54,3 +54,18 @@ The file is data only: it changes what the dashboard says, never what may be pul
 control-plane release catalog-sign   --file limitations.json --key <private key file> --key-id nile-catalog-1
 control-plane release catalog-verify --file limitations.json
 ```
+
+## market-calendars.json
+
+Exchange holidays and early closes, written by hand from the exchanges' public announcements. Every Control Plane that
+knows the file downloads it every hour. Each calendar names its sources; times are in the calendar's own zone. Only
+dates confirmed by the exchange itself are listed.
+
+`serial` is the UTC date of `updated_at` followed by 01 to 99, and must rise with every change. A future date that is
+left out of a later file stays in use; to take one back, list it under the calendar's `withdrawn` with a reason, and
+keep it there until the date has passed. The file has its own signature context, so `catalog-sign` does not sign it:
+
+```
+control-plane release market-calendars-sign --file market-calendars.json --previous <last published file> --key <private key file> --key-id nile-catalog-1
+control-plane release catalog-verify        --file market-calendars.json
+```
