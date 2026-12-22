@@ -1,7 +1,7 @@
 {
  "schema": "nile.market-calendars/v1",
- "serial": 2026122203,
- "updated_at": "2026-12-22T09:57:38Z",
+ "serial": 2026122204,
+ "updated_at": "2026-12-22T10:04:15Z",
  "calendars": [
   {
    "id": "xasx",
@@ -924,6 +924,70 @@
      "date": "2027-03-29",
      "kind": "closed",
      "name": "Easter Monday"
+    }
+   ]
+  },
+  {
+   "id": "xswx",
+   "name": "SIX Swiss Exchange",
+   "zone": "Europe/Zurich",
+   "covers_to": "2027-12-31",
+   "sources": [
+    "https://www.six-group.com/dam/download/the-swiss-stock-exchange/trading/trading-provisions/regulation/trading-guides/trading-calendar-2026.pdf",
+    "https://www.six-group.com/dam/download/the-swiss-stock-exchange/trading/trading-provisions/regulation/trading-guides/trading-calendar-2027.pdf",
+    "https://www.financecalendar.com/?p=1650",
+    "https://www.tradinghours.com/markets/six"
+   ],
+   "events": [
+    {
+     "date": "2026-12-24",
+     "kind": "closed",
+     "name": "Christmas Eve"
+    },
+    {
+     "date": "2026-12-25",
+     "kind": "closed",
+     "name": "Christmas Day"
+    },
+    {
+     "date": "2026-12-31",
+     "kind": "closed",
+     "name": "New Year's Eve"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "closed",
+     "name": "New Year's Day"
+    },
+    {
+     "date": "2027-03-26",
+     "kind": "closed",
+     "name": "Good Friday"
+    },
+    {
+     "date": "2027-03-29",
+     "kind": "closed",
+     "name": "Easter Monday"
+    },
+    {
+     "date": "2027-05-06",
+     "kind": "closed",
+     "name": "Ascension Day"
+    },
+    {
+     "date": "2027-05-17",
+     "kind": "closed",
+     "name": "Whit Monday"
+    },
+    {
+     "date": "2027-12-24",
+     "kind": "closed",
+     "name": "Christmas Eve"
+    },
+    {
+     "date": "2027-12-31",
+     "kind": "closed",
+     "name": "New Year's Eve"
     }
    ]
   },
