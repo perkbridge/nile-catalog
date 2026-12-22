@@ -1,7 +1,7 @@
 {
  "schema": "nile.market-calendars/v1",
- "serial": 2026122201,
- "updated_at": "2026-12-22T09:37:18Z",
+ "serial": 2026122202,
+ "updated_at": "2026-12-22T09:41:44Z",
  "calendars": [
   {
    "id": "xasx",
@@ -245,6 +245,116 @@
      "kind": "early_close",
      "from": "12:00",
      "name": "New Year's Eve"
+    }
+   ]
+  },
+  {
+   "id": "xlon",
+   "name": "London Stock Exchange",
+   "zone": "Europe/London",
+   "covers_to": "2028-05-29",
+   "sources": [
+    "https://www.londonstockexchange.com/equities-trading/business-days"
+   ],
+   "events": [
+    {
+     "date": "2026-12-24",
+     "kind": "early_close",
+     "from": "12:30",
+     "name": "Christmas Eve"
+    },
+    {
+     "date": "2026-12-25",
+     "kind": "closed",
+     "name": "Christmas Day"
+    },
+    {
+     "date": "2026-12-28",
+     "kind": "closed",
+     "name": "Boxing Day (substitute day)"
+    },
+    {
+     "date": "2026-12-31",
+     "kind": "early_close",
+     "from": "12:30",
+     "name": "New Year's Eve"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "closed",
+     "name": "New Year's Day"
+    },
+    {
+     "date": "2027-03-26",
+     "kind": "closed",
+     "name": "Good Friday"
+    },
+    {
+     "date": "2027-03-29",
+     "kind": "closed",
+     "name": "Easter Monday"
+    },
+    {
+     "date": "2027-05-03",
+     "kind": "closed",
+     "name": "Early May bank holiday"
+    },
+    {
+     "date": "2027-05-31",
+     "kind": "closed",
+     "name": "Spring bank holiday"
+    },
+    {
+     "date": "2027-08-30",
+     "kind": "closed",
+     "name": "Summer bank holiday"
+    },
+    {
+     "date": "2027-12-24",
+     "kind": "early_close",
+     "from": "12:30",
+     "name": "Christmas Eve"
+    },
+    {
+     "date": "2027-12-27",
+     "kind": "closed",
+     "name": "Christmas Day (substitute day)"
+    },
+    {
+     "date": "2027-12-28",
+     "kind": "closed",
+     "name": "Boxing Day (substitute day)"
+    },
+    {
+     "date": "2027-12-31",
+     "kind": "early_close",
+     "from": "12:30",
+     "name": "New Year's Eve"
+    },
+    {
+     "date": "2028-01-03",
+     "kind": "closed",
+     "name": "New Year's Day (substitute day)"
+    },
+    {
+     "date": "2028-04-14",
+     "kind": "closed",
+     "name": "Good Friday"
+    },
+    {
+     "date": "2028-04-17",
+     "kind": "closed",
+     "name": "Easter Monday"
+    },
+    {
+     "date": "2028-05-01",
+     "kind": "closed",
+     "name": "Early May bank holiday"
+    },
+    {
+     "date": "2028-05-29",
+     "kind": "closed",
+     "name": "Spring bank holiday"
     }
    ]
   },
