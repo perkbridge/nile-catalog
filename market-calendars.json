@@ -1,0 +1,520 @@
+{
+ "schema": "nile.market-calendars/v1",
+ "serial": 2026122201,
+ "updated_at": "2026-12-22T09:37:18Z",
+ "calendars": [
+  {
+   "id": "xasx",
+   "name": "Australian Securities Exchange",
+   "zone": "Australia/Sydney",
+   "covers_to": "2027-12-31",
+   "sources": [
+    "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar.html"
+   ],
+   "events": [
+    {
+     "date": "2026-12-24",
+     "kind": "early_close",
+     "from": "14:10",
+     "name": "Christmas Eve"
+    },
+    {
+     "date": "2026-12-25",
+     "kind": "closed",
+     "name": "Christmas Day"
+    },
+    {
+     "date": "2026-12-28",
+     "kind": "closed",
+     "name": "Boxing Day (substitute day)"
+    },
+    {
+     "date": "2026-12-31",
+     "kind": "early_close",
+     "from": "14:10",
+     "name": "New Year's Eve"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "closed",
+     "name": "New Year's Day"
+    },
+    {
+     "date": "2027-01-26",
+     "kind": "closed",
+     "name": "Australia Day"
+    },
+    {
+     "date": "2027-03-26",
+     "kind": "closed",
+     "name": "Good Friday"
+    },
+    {
+     "date": "2027-03-29",
+     "kind": "closed",
+     "name": "Easter Monday"
+    },
+    {
+     "date": "2027-06-14",
+     "kind": "closed",
+     "name": "King's Birthday"
+    },
+    {
+     "date": "2027-12-24",
+     "kind": "early_close",
+     "from": "14:10",
+     "name": "Christmas Eve"
+    },
+    {
+     "date": "2027-12-27",
+     "kind": "closed",
+     "name": "Christmas Day (substitute day)"
+    },
+    {
+     "date": "2027-12-28",
+     "kind": "closed",
+     "name": "Boxing Day (substitute day)"
+    },
+    {
+     "date": "2027-12-31",
+     "kind": "early_close",
+     "from": "14:10",
+     "name": "New Year's Eve"
+    }
+   ]
+  },
+  {
+   "id": "xeur",
+   "name": "Eurex",
+   "zone": "Europe/Berlin",
+   "covers_to": "2027-12-31",
+   "sources": [
+    "https://www.eurex.com/ex-en/trade/trading-calendar/holiday-regulations",
+    "https://www.eurex.com/resource/blob/4873184/d03af1201fbd640ba30e29ae5359c371/data/tradingcalendar_2026_en.pdf"
+   ],
+   "events": [
+    {
+     "date": "2026-12-24",
+     "kind": "closed",
+     "name": "Christmas Eve"
+    },
+    {
+     "date": "2026-12-25",
+     "kind": "closed",
+     "name": "Christmas Day"
+    },
+    {
+     "date": "2026-12-31",
+     "kind": "closed",
+     "name": "New Year's Eve"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "closed",
+     "name": "New Year's Day"
+    },
+    {
+     "date": "2027-03-26",
+     "kind": "closed",
+     "name": "Good Friday"
+    },
+    {
+     "date": "2027-03-29",
+     "kind": "closed",
+     "name": "Easter Monday"
+    },
+    {
+     "date": "2027-12-24",
+     "kind": "closed",
+     "name": "Christmas Eve"
+    },
+    {
+     "date": "2027-12-31",
+     "kind": "closed",
+     "name": "New Year's Eve"
+    }
+   ]
+  },
+  {
+   "id": "xhkg",
+   "name": "Hong Kong Exchange",
+   "zone": "Asia/Hong_Kong",
+   "covers_to": "2027-12-31",
+   "sources": [
+    "https://www.hkex.com.hk/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/SEHK_CT_077_2026Jun01162846?sc_lang=en",
+    "https://www.hkex.com.hk/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/SEHK_CT_191_2026Dec01170848?sc_lang=en",
+    "https://www.hkex.com.hk/Services/Trading-hours-and-Severe-Weather-Arrangements/Trading-Hours/Securities-Market?sc_lang=en"
+   ],
+   "events": [
+    {
+     "date": "2026-12-24",
+     "kind": "early_close",
+     "from": "12:00",
+     "name": "Christmas Eve"
+    },
+    {
+     "date": "2026-12-25",
+     "kind": "closed",
+     "name": "Christmas Day"
+    },
+    {
+     "date": "2026-12-31",
+     "kind": "early_close",
+     "from": "12:00",
+     "name": "New Year's Eve"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "closed",
+     "name": "New Year's Day"
+    },
+    {
+     "date": "2027-02-05",
+     "kind": "early_close",
+     "from": "12:00",
+     "name": "Lunar New Year's Eve"
+    },
+    {
+     "date": "2027-02-08",
+     "kind": "closed",
+     "name": "Third day of Lunar New Year"
+    },
+    {
+     "date": "2027-02-09",
+     "kind": "closed",
+     "name": "Fourth day of Lunar New Year"
+    },
+    {
+     "date": "2027-03-26",
+     "kind": "closed",
+     "name": "Good Friday"
+    },
+    {
+     "date": "2027-03-29",
+     "kind": "closed",
+     "name": "Easter Monday"
+    },
+    {
+     "date": "2027-04-05",
+     "kind": "closed",
+     "name": "Ching Ming Festival"
+    },
+    {
+     "date": "2027-05-13",
+     "kind": "closed",
+     "name": "Birthday of the Buddha"
+    },
+    {
+     "date": "2027-06-09",
+     "kind": "closed",
+     "name": "Tuen Ng Festival"
+    },
+    {
+     "date": "2027-07-01",
+     "kind": "closed",
+     "name": "HKSAR Establishment Day"
+    },
+    {
+     "date": "2027-09-16",
+     "kind": "closed",
+     "name": "Day after Mid-Autumn Festival"
+    },
+    {
+     "date": "2027-10-01",
+     "kind": "closed",
+     "name": "National Day"
+    },
+    {
+     "date": "2027-10-08",
+     "kind": "closed",
+     "name": "Chung Yeung Festival"
+    },
+    {
+     "date": "2027-12-24",
+     "kind": "early_close",
+     "from": "12:00",
+     "name": "Christmas Eve"
+    },
+    {
+     "date": "2027-12-27",
+     "kind": "closed",
+     "name": "First weekday after Christmas Day"
+    },
+    {
+     "date": "2027-12-31",
+     "kind": "early_close",
+     "from": "12:00",
+     "name": "New Year's Eve"
+    }
+   ]
+  },
+  {
+   "id": "xnys",
+   "name": "NYSE and Nasdaq",
+   "zone": "America/New_York",
+   "covers_to": "2028-12-31",
+   "sources": [
+    "https://www.businesswire.com/news/home/20251223981478/en/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar"
+   ],
+   "events": [
+    {
+     "date": "2026-12-24",
+     "kind": "early_close",
+     "from": "13:00",
+     "name": "Christmas Eve"
+    },
+    {
+     "date": "2026-12-25",
+     "kind": "closed",
+     "name": "Christmas Day"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "closed",
+     "name": "New Year's Day"
+    },
+    {
+     "date": "2027-01-18",
+     "kind": "closed",
+     "name": "Martin Luther King Jr. Day"
+    },
+    {
+     "date": "2027-02-15",
+     "kind": "closed",
+     "name": "Washington's Birthday"
+    },
+    {
+     "date": "2027-03-26",
+     "kind": "closed",
+     "name": "Good Friday"
+    },
+    {
+     "date": "2027-05-31",
+     "kind": "closed",
+     "name": "Memorial Day"
+    },
+    {
+     "date": "2027-06-18",
+     "kind": "closed",
+     "name": "Juneteenth (observed)"
+    },
+    {
+     "date": "2027-07-05",
+     "kind": "closed",
+     "name": "Independence Day (observed)"
+    },
+    {
+     "date": "2027-09-06",
+     "kind": "closed",
+     "name": "Labor Day"
+    },
+    {
+     "date": "2027-11-25",
+     "kind": "closed",
+     "name": "Thanksgiving Day"
+    },
+    {
+     "date": "2027-11-26",
+     "kind": "early_close",
+     "from": "13:00",
+     "name": "Day after Thanksgiving"
+    },
+    {
+     "date": "2027-12-24",
+     "kind": "closed",
+     "name": "Christmas Day (observed)"
+    },
+    {
+     "date": "2028-01-17",
+     "kind": "closed",
+     "name": "Martin Luther King Jr. Day"
+    },
+    {
+     "date": "2028-02-21",
+     "kind": "closed",
+     "name": "Washington's Birthday"
+    },
+    {
+     "date": "2028-04-14",
+     "kind": "closed",
+     "name": "Good Friday"
+    },
+    {
+     "date": "2028-05-29",
+     "kind": "closed",
+     "name": "Memorial Day"
+    },
+    {
+     "date": "2028-06-19",
+     "kind": "closed",
+     "name": "Juneteenth"
+    },
+    {
+     "date": "2028-07-03",
+     "kind": "early_close",
+     "from": "13:00",
+     "name": "Day before Independence Day"
+    },
+    {
+     "date": "2028-07-04",
+     "kind": "closed",
+     "name": "Independence Day"
+    },
+    {
+     "date": "2028-09-04",
+     "kind": "closed",
+     "name": "Labor Day"
+    },
+    {
+     "date": "2028-11-23",
+     "kind": "closed",
+     "name": "Thanksgiving Day"
+    },
+    {
+     "date": "2028-11-24",
+     "kind": "early_close",
+     "from": "13:00",
+     "name": "Day after Thanksgiving"
+    },
+    {
+     "date": "2028-12-25",
+     "kind": "closed",
+     "name": "Christmas Day"
+    }
+   ]
+  },
+  {
+   "id": "xpar",
+   "name": "Euronext Paris, Amsterdam, Brussels, Lisbon",
+   "zone": "Europe/Paris",
+   "covers_to": "2027-12-31",
+   "sources": [
+    "https://live.euronext.com/en/resources/trading-hours-holidays",
+    "https://www.euronext.com/en/trading-calendars-hours"
+   ],
+   "events": [
+    {
+     "date": "2026-12-25",
+     "kind": "closed",
+     "name": "Christmas Day"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "closed",
+     "name": "New Year's Day"
+    },
+    {
+     "date": "2027-03-26",
+     "kind": "closed",
+     "name": "Good Friday"
+    },
+    {
+     "date": "2027-03-29",
+     "kind": "closed",
+     "name": "Easter Monday"
+    }
+   ]
+  },
+  {
+   "id": "xtks",
+   "name": "Tokyo Stock Exchange",
+   "zone": "Asia/Tokyo",
+   "covers_to": "2027-12-31",
+   "sources": [
+    "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/"
+   ],
+   "events": [
+    {
+     "date": "2026-12-31",
+     "kind": "closed",
+     "name": "Market holiday (year end)"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "closed",
+     "name": "New Year's Day"
+    },
+    {
+     "date": "2027-01-11",
+     "kind": "closed",
+     "name": "Coming of Age Day"
+    },
+    {
+     "date": "2027-02-11",
+     "kind": "closed",
+     "name": "National Foundation Day"
+    },
+    {
+     "date": "2027-02-23",
+     "kind": "closed",
+     "name": "Emperor's Birthday"
+    },
+    {
+     "date": "2027-03-22",
+     "kind": "closed",
+     "name": "Vernal Equinox (observed)"
+    },
+    {
+     "date": "2027-04-29",
+     "kind": "closed",
+     "name": "Showa Day"
+    },
+    {
+     "date": "2027-05-03",
+     "kind": "closed",
+     "name": "Constitution Memorial Day"
+    },
+    {
+     "date": "2027-05-04",
+     "kind": "closed",
+     "name": "Greenery Day"
+    },
+    {
+     "date": "2027-05-05",
+     "kind": "closed",
+     "name": "Children's Day"
+    },
+    {
+     "date": "2027-07-19",
+     "kind": "closed",
+     "name": "Marine Day"
+    },
+    {
+     "date": "2027-08-11",
+     "kind": "closed",
+     "name": "Mountain Day"
+    },
+    {
+     "date": "2027-09-20",
+     "kind": "closed",
+     "name": "Respect for the Aged Day"
+    },
+    {
+     "date": "2027-09-23",
+     "kind": "closed",
+     "name": "Autumnal Equinox"
+    },
+    {
+     "date": "2027-10-11",
+     "kind": "closed",
+     "name": "Sports Day"
+    },
+    {
+     "date": "2027-11-03",
+     "kind": "closed",
+     "name": "Culture Day"
+    },
+    {
+     "date": "2027-11-23",
+     "kind": "closed",
+     "name": "Labor Thanksgiving Day"
+    },
+    {
+     "date": "2027-12-31",
+     "kind": "closed",
+     "name": "Market holiday (year end)"
+    }
+   ]
+  }
+ ]
+}
