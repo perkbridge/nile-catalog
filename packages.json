@@ -327,8 +327,15 @@
       "description": "Runs a user-written Go broker connector, one container per account (ADR-075).",
       "runtime_type": "user_connector",
       "path": "nile-connector-go-runtime",
-      "latest": "main-4253b962",
+      "latest": "main-01c69481",
       "versions": [
+        {
+          "version": "main-01c69481",
+          "published_at": "2027-01-01T12:05:00Z",
+          "digest": "sha256:8f01cd902bdd35adfaad84425e479945dc5897dd655b2ac8ad9b5792459778fe",
+          "transfer_bytes": 13284530,
+          "notes": "From nile main 01c69481. Runs one account of a user-written Go broker connector (ADR-075): supervisor, nile-risk, nile-runtime and executor; the demo check waits for a closing deal the broker writes late (#2269). Built against nile-connector-go-build main-01c69481. Trivy 0 Critical, 0 High."
+        },
         {
           "version": "main-4253b962",
           "published_at": "2027-01-01T11:00:00Z",
@@ -358,8 +365,15 @@
       "description": "Builds a user-written Go broker connector on the account's server (ADR-075 D2a.3); never runs an account.",
       "runtime_type": "connector_go_build",
       "path": "nile-connector-go-build",
-      "latest": "main-4253b962",
+      "latest": "main-01c69481",
       "versions": [
+        {
+          "version": "main-01c69481",
+          "published_at": "2027-01-01T12:05:00Z",
+          "digest": "sha256:f18748dd3fc73a6fd5a8ea9ee304700f2bb8e9a421fdc13784c0e35c38aede79",
+          "transfer_bytes": 82699034,
+          "notes": "From nile main 01c69481. Builds a user-written Go connector once per version on the account's server (Go 1.27.5 toolchain, nile-connector-gobuild, package proxy); OS packages upgraded at build. Never runs an account. Trivy 0 Critical, 0 High."
+        },
         {
           "version": "main-4253b962",
           "published_at": "2027-01-01T11:00:00Z",
@@ -389,8 +403,15 @@
       "description": "Runs a user-written Python broker connector, one container per account (ADR-075).",
       "runtime_type": "user_connector",
       "path": "nile-connector-python",
-      "latest": "main-4253b962",
+      "latest": "main-01c69481",
       "versions": [
+        {
+          "version": "main-01c69481",
+          "published_at": "2027-01-01T12:05:00Z",
+          "digest": "sha256:58a7c91fd93785f2fe1b13a51b81a942fc8755fb7c63857ab288160518b5f07b",
+          "transfer_bytes": 62037336,
+          "notes": "From nile main 01c69481. Runs one account of a user-written Python broker connector (ADR-075) on Python 3.12 with perkbridge-connect 1.14.0; the demo check waits for a closing deal the broker writes late (#2269). Trivy 0 Critical; 6 High, all assessed."
+        },
         {
           "version": "main-4253b962",
           "published_at": "2027-01-01T11:05:00Z",
