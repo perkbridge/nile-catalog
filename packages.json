@@ -382,6 +382,23 @@
           "notes": "From nile main efc280ce. Builds a user-written Go connector once per version on the account's server (Go 1.27.5 toolchain, nile-connector-gobuild, package proxy). Never runs an account. Trivy 0 Critical, 13 High (Alpine busybox, OpenSSL of the pinned golang base)."
         }
       ]
+    },
+    {
+      "package": "nile-connector-python-runtime",
+      "name": "Python connector",
+      "description": "Runs a user-written Python broker connector, one container per account (ADR-075).",
+      "runtime_type": "user_connector",
+      "path": "nile-connector-python",
+      "latest": "main-4253b962",
+      "versions": [
+        {
+          "version": "main-4253b962",
+          "published_at": "2027-01-01T11:05:00Z",
+          "digest": "sha256:899437676ce06dddc5b3562e5227b0406c65611faeadff5ffc5855275187468e",
+          "transfer_bytes": 62036670,
+          "notes": "From nile main 4253b962. Runs one account of a user-written Python broker connector (ADR-075) on Python 3.12 with perkbridge-connect 1.14.0: supervisor, nile-risk, nile-runtime and executor. Unneeded OS packages removed (#2263). Trivy 0 Critical; 6 High, all assessed."
+        }
+      ]
     }
   ]
 }
